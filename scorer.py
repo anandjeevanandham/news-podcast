@@ -8,7 +8,10 @@ KEYWORDS = {
             "software",
             "semiconductor",
             "chip",
-            "cyber"
+            "cyber",
+            "robot",
+            "data center",
+            "cloud"
         ]
     },
 
@@ -20,7 +23,9 @@ KEYWORDS = {
             "president",
             "election",
             "parliament",
-            "policy"
+            "policy",
+            "lawmakers",
+            "regulation"
         ]
     },
 
@@ -33,7 +38,10 @@ KEYWORDS = {
             "taiwan",
             "nato",
             "military",
-            "sanction"
+            "sanction",
+            "missile",
+            "defense",
+            "security"
         ]
     },
 
@@ -45,13 +53,16 @@ KEYWORDS = {
             "inflation",
             "gdp",
             "bank",
-            "tariff"
+            "tariff",
+            "interest rate",
+            "market"
         ]
     }
 }
 
-def score_article(title, description):
-    text = f"{title} {description}".lower()
+
+def score_article(title, summary):
+    text = f"{title} {summary}".lower()
 
     score = 0
     tags = []

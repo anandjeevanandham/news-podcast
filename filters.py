@@ -1,24 +1,49 @@
-EXCLUDED = [
-    "sport",
-    "football",
-    "soccer",
-    "baseball",
-    "tennis",
-    "weather",
-    "storm",
-    "rainfall",
-    "celebrity",
-    "movie",
-    "film",
-    "music",
-    "entertainment"
-]
+EXCLUDED = {
+    "sports": [
+        "football",
+        "soccer",
+        "champions league",
+        "premier league",
+        "cricket",
+        "tennis",
+        "rugby",
+        "formula one",
+        "f1",
+        "olympics",
+        "baseball",
+        "basketball"
+    ],
 
-def should_keep(title, description):
-    text = f"{title} {description}".lower()
+    "weather": [
+        "weather",
+        "storm",
+        "rainfall",
+        "hurricane",
+        "flood",
+        "heatwave",
+        "snow",
+        "typhoon"
+    ],
 
-    for word in EXCLUDED:
-        if word in text:
-            return False
+    "entertainment": [
+        "movie",
+        "film",
+        "actor",
+        "actress",
+        "music",
+        "celebrity",
+        "tv show",
+        "concert"
+    ]
+}
+
+
+def should_keep(title, summary):
+    text = f"{title} {summary}".lower()
+
+    for keywords in EXCLUDED.values():
+        for keyword in keywords:
+            if keyword in text:
+                return False
 
     return True

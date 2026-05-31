@@ -1,3 +1,4 @@
 FEEDS = {
-    "nhk_world": "https://www3.nhk.or.jp/rss/news/cat0.xml"
+    "bbc_world": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "bbc_technology": "https://feeds.bbci.co.uk/news/technology/rss.xml"
 }
